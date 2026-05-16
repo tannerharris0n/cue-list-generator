@@ -62,7 +62,7 @@ Quality of syntax hints depends on how well-documented each console family is. E
 Requires Node.js 20+.
 
 ```bash
-git clone https://github.com/tannerharrison/cue-list-generator.git
+git clone https://github.com/tannerharris0n/cue-list-generator.git
 cd cue-list-generator
 npm install
 npm run dev          # http://localhost:5173 (vite dev server)
